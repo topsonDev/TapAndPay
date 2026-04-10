@@ -1,0 +1,112 @@
+.card {
+  background: var(--surface);
+  border-radius: 24px;
+  padding: 48px;
+  width: 440px;
+  max-width: 95vw;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 16px 0 8px;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.label {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.input {
+  background: #0F0F23;
+  border: 1px solid #2A2A5E;
+  border-radius: 12px;
+  color: var(--text);
+  font-size: 24px;
+  padding: 14px 18px;
+  width: 100%;
+  outline: none;
+}
+
+.input:focus { border-color: var(--accent); }
+
+.assetGroup {
+  display: flex;
+  gap: 8px;
+}
+
+.assetBtn {
+  flex: 1;
+  background: #0F0F23;
+  border: 1px solid #2A2A5E;
+  border-radius: 10px;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.assetBtnActive {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.submitBtn {
+  background: var(--accent);
+  border: none;
+  border-radius: 50px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 700;
+  margin-top: 8px;
+  padding: 16px;
+  transition: opacity 0.15s;
+  width: 100%;
+}
+
+.submitBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.spinner {
+  width: 56px;
+  height: 56px;
+  border: 4px solid #2A2A5E;
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin: 0 auto 24px;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.successIcon {
+  font-size: 64px;
+  color: var(--success);
+  margin-bottom: 16px;
+  font-weight: 700;
+}
