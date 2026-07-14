@@ -7,26 +7,26 @@ import { PaymentSuccess } from '../components/PaymentSuccess';
 
 type TerminalState = 'idle' | 'pending' | 'success' | 'failed';
 
-// interface PendingPayment {
-//   paymentId: string;
-//   amount: number;
-//   asset: string;
-// }
+interface PendingPayment {
+  paymentId: string;
+  amount: number;
+  asset: string;
+}
 
-// export default function TerminalPage() {
-//   const [state, setState] = useState<TerminalState>('idle');
-//   const [payment, setPayment] = useState<PendingPayment | null>(null);
+export default function TerminalPage() {
+  const [state, setState] = useState<TerminalState>('idle');
+  const [payment, setPayment] = useState<PendingPayment | null>(null);
 
-//   const handleInitiate = (p: PendingPayment) => {
-//     setPayment(p);
-//     setState('pending');
-//   };
+  const handleInitiate = (p: PendingPayment) => {
+    setPayment(p);
+    setState('pending');
+  };
 
-//   const handleSuccess = () => setState('success');
-//   const handleReset = () => {
-//     setState('idle');
-//     setPayment(null);
-//   };
+  const handleSuccess = () => setState('success');
+  const handleReset = () => {
+    setState('idle');
+    setPayment(null);
+  };
 
   return (
     <main style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
