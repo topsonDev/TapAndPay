@@ -29,3 +29,30 @@ export const ASSET_ISSUERS = {
     EURC: 'GDHU6WRG4IEQXM5NZ4BMPKOXHW76MZM4Y2IEMFDVXBSDP6SJY4ITNPP',
   },
 } as const;
+
+/**
+ * Stellar Asset Contract (SAC) addresses — the C... contract ids the Soroban
+ * payment contract transfers through. These differ from the classic G... issuer
+ * above and must be deployed/wrapped per network with `stellar contract asset`.
+ *
+ * TODO(deploy): populate real SAC ids after wrapping each asset on each network.
+ * XLM has a canonical SAC per network; USDC/EURC must be wrapped from the issuer
+ * above. Left empty so the app fails loudly rather than paying a wrong contract.
+ */
+export const ASSET_CONTRACTS = {
+  testnet: {
+    XLM: '',
+    USDC: '',
+    EURC: '',
+  },
+  futurenet: {
+    XLM: '',
+    USDC: '',
+    EURC: '',
+  },
+  mainnet: {
+    XLM: '',
+    USDC: '',
+    EURC: '',
+  },
+} as const;
